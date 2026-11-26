@@ -17,7 +17,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py .
 COPY throth_api.py .
 
-ARG THROTH_BUILD=20261126-http-search
+ARG THROTH_BUILD=20261126-chromium-search
 
 RUN echo "Downloading Throth release: $THROTH_BUILD" \
     && mkdir -p /app/bin /root/throth/chrome-profile \
